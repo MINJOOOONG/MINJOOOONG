@@ -12,7 +12,7 @@
   <br>
   🚀 새로운 아이디어를 실험하고 실제 서비스로 만들어보는 것을 좋아합니다.<br>
   “왜 이렇게 동작할까?”를 자주 고민하며 더 나은 구조를 설계하려 노력합니다.<br>
-  혼자서도, 팀에서도 즐겁게 성장하는 개발자가 되고 싶습니다.<br>
+ 함께 즐겁게 성장하는 개발자가 되고 싶습니다.<br>
 </p>
 
 <div align="center">
@@ -95,18 +95,7 @@
 
 <h3 align="center">🚀 Projects</h3>
 
-<p align="center">
-  개인 사이드 프로젝트와 실험적인 작업들은 아래 저장소에서 확인하실 수 있습니다.<br>
-  아이디어를 실제 서비스로 구현하는 과정을 중요하게 생각합니다.
-</p>
 
-<br>
-
-<div align="center">
-  <a href="https://github.com/MINJOOOONG?tab=repositories"> 
-    <img src="https://img.shields.io/badge/📂_Project_Archives-View_All-ff69b4?style=for-the-badge&logo=github&logoColor=white" height="40"/>
-  </a>
-</div>
 
 <br>
 <br>
