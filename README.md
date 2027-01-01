@@ -1,4 +1,4 @@
-[![Minjoo Suh — 2026 GitHub recap with 932 contributions across 125 active days](./assets/recap-2026.svg)](https://github.com/MINJOOOONG?tab=overview&from=2026-01-01&to=2026-12-31)
+[![Minjoo Suh — 2026 GitHub recap with 932 contributions across 125 active days](https://raw.githubusercontent.com/MINJOOOONG/MINJOOOONG/e994d7cf35165f6bc61f41c2eb70075213d325be/assets/recap-2026.svg)](https://github.com/MINJOOOONG?tab=overview&from=2026-01-01&to=2026-12-31)
 
 <p align="center">
   <a href="https://portfolio-minjoo.vercel.app/portfolio#projects">Portfolio</a> &nbsp; ♡ &nbsp;
