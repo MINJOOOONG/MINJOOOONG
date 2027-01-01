@@ -1,50 +1,38 @@
-<img src="./assets/minjoo.svg" width="100%" alt="Minjoo Suh — Software Engineering &amp; AI Quality · Seoul, Korea">
+[<img src="./assets/minjoo.svg" width="100%" alt="Minjoo Suh · Software Developer & AI QA">](https://portfolio-minjoo.vercel.app/portfolio#about)
 
-I build web apps and test how they behave when things get messy. One question I like to ask during a design review is **what happens if someone taps Pay twice on a slow connection?**
+<p align="center">
+  Hi, I’m Minjoo! I build little tools for things I keep doing by hand.<br>
+  I’ve turned scattered study notes into an app and a blogger’s checklist into an AI assistant.
+</p>
 
-At **Toss**, I tested commerce flows across iOS, Android, and the web. At **Thoth AI**, I work on Korean-language AI quality, coach reviewers, and turn tricky cases into examples the team can use.
+<p align="center">
+  <a href="https://portfolio-minjoo.vercel.app/portfolio#projects"><b>My portfolio</b></a> &nbsp; ✿ &nbsp;
+  <a href="https://joodev-sandy.vercel.app/"><b>Dev blog</b></a> &nbsp; ✿ &nbsp;
+  <a href="https://portfolio-minjoo.vercel.app/portfolio#contact"><b>Say hello</b></a>
+</p>
 
-## Selected projects
-
-### 🟣 [ReviewForge](https://github.com/MINJOOOONG/reviewforge-agentforge-seoul) &nbsp; · &nbsp; AI writing assistant
-
-As a blogger, I kept switching between my photos, visit notes, and campaign briefs. I built ReviewForge to draft reviews from my own material and flag missing requirements before I publish.
-
-`Next.js` `TypeScript` &nbsp; [Try the live demo ↗](https://reviewforge-agentforge-seoul.vercel.app)
-
-### 🔵 [Commerce Platform](https://github.com/MINJOOOONG/E-commerce-Backend-) &nbsp; · &nbsp; Backend engineering
-
-How do you keep product rankings current as shoppers browse and buy? This project uses Kafka to process shopping events, Redis to serve live rankings, and Spring Batch to build weekly and monthly rankings.
-
-`Java 21` `Spring Boot` `MySQL` `Redis` `Kafka`
-
-### 🟠 [AntBattle](https://github.com/MINJOOOONG/AntBattle) &nbsp; · &nbsp; Social game
-
-Two friends each pick a Korean stock and agree on a finish date. The ant with the better return grows bigger as prices change. Winners earn accessories for their ants. No real money changes hands.
-
-`TypeScript` `Express` `PostgreSQL` `Prisma`
-
-## How I test
-
-| When I see… | I ask… |
-| :--- | :--- |
-| A checkout timeout | Did the payment succeed before the app lost the response? What happens on retry? |
-| A generated review | Can I trace each claim to a photo or a note from the visit? |
-| Two reviewers who disagree | Which detail changed the decision? Can we turn it into a test case? |
-
-<details>
-<summary><strong>Tools &amp; background</strong></summary>
-
-- **Web** · React, Next.js, TypeScript, Node.js
-- **Testing** · TestRail, Jira, JUnit 5, Testcontainers
-- **Analysis** · SQL, Excel, A/B testing
-- **Education** · B.S. in Information and Communications Engineering, Hankuk University of Foreign Studies
-
-</details>
-
-<details>
-<summary><strong>After hours · My GitAnimals farm</strong></summary>
 <p align="center">
   <a href="https://www.gitanimals.org/en_US?utm_medium=image&amp;utm_source=MINJOOOONG&amp;utm_content=farm"><img src="https://render.gitanimals.org/farms/MINJOOOONG" width="620" alt="Minjoo's GitAnimals farm"></a>
 </p>
-</details>
+
+<h2 align="center">Things I’ve made 🌷</h2>
+
+<p align="center">
+  <a href="https://github.com/MINJOOOONG/joodev"><img width="32%" src="./assets/JooDev.svg" alt="JooDev blog and editor"></a>
+  <a href="https://github.com/MINJOOOONG/E-commerce-Backend-"><img width="32%" src="./assets/Commerce.svg" alt="Commerce backend"></a>
+  <a href="https://github.com/MINJOOOONG/reviewforge-agentforge-seoul"><img width="32%" src="./assets/ReviewForge.svg" alt="ReviewForge writing assistant"></a>
+</p>
+
+- **[JooDev](https://joodev-sandy.vercel.app/)** — My dev blog, with a custom editor for writing, tagging, and publishing posts.
+- **[Commerce](https://github.com/MINJOOOONG/E-commerce-Backend-)** — A Spring Boot backend that tracks live product rankings with Kafka and Redis.
+- **[ReviewForge](https://reviewforge-agentforge-seoul.vercel.app/)** — A writing assistant that drafts reviews from my photos and notes, then checks each campaign requirement.
+
+<h2 align="center">Inside my notebook ✏️</h2>
+
+I tested shopping flows across iOS, Android, and the web at **Toss**. At **Thoth AI**, I coach Korean-language reviewers and turn tricky judgment calls into examples the team can use.
+
+🌱 **Web** &nbsp; React · Next.js · TypeScript · Node.js  
+🍋 **Backend** &nbsp; Java · Spring Boot · MySQL · Redis · Kafka  
+🫐 **Quality** &nbsp; TestRail · Jira · JUnit 5 · SQL · A/B testing
+
+<p align="center"><a href="https://portfolio-minjoo.vercel.app/portfolio#projects">See more projects in my portfolio ↗</a></p>
