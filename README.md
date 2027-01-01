@@ -1,4 +1,4 @@
-[<img src="./assets/minjoo.svg" width="100%" alt="Minjoo Suh · Software Developer & AI QA">](https://portfolio-minjoo.vercel.app/portfolio#about)
+[<img src="https://raw.githubusercontent.com/MINJOOOONG/MINJOOOONG/16945df909dfadb5c4f77f23ad98e24ad4bdc4e0/assets/minjoo.svg" width="100%" alt="Minjoo Suh · Software Developer & AI QA">](https://portfolio-minjoo.vercel.app/portfolio#about)
 
 <p align="center">
   Hi, I’m Minjoo! I build little tools for things I keep doing by hand.<br>
