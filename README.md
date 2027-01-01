@@ -8,7 +8,7 @@
 
 # 🎀 Minjoo’s Profile Card  //  README.md
 
-> I write the code, try to break it, and feed the animals along the way. 🐾
+> I sketch it, code it, test it, and remember to feed the animals. 🐾
 
 <p align="center">
   <a href="https://www.gitanimals.org/en_US?utm_medium=image&amp;utm_source=MINJOOOONG&amp;utm_content=farm"><img src="https://render.gitanimals.org/farms/MINJOOOONG" width="620" alt="Minjoo's GitAnimals farm"></a>
@@ -16,11 +16,13 @@
 
 ## 🐰 `about_me.card`
 
-Hi, I’m **Minjoo Suh**, a software developer based in **Seoul, Korea**. I build web apps with **TypeScript and Next.js** and backend services with **Java and Spring Boot**.
+Hi, I’m **Minjoo Suh** 👋 I’m a **software developer** based in **Seoul, Korea**. I also wear a few other hats as a **product planner**, **UI/UX designer**, and **quality assurance (QA) specialist**.
 
-**I learn quickly by getting hands-on.** When I join a new team, I pick one feature, trace it from the UI to the database, and make a small change I can test. That gives me a working picture of the codebase and helps me ask better questions.
+I like taking a feature from the first sketch to the final release. I start by figuring out what someone wants to do, map out the shortest path through the interface, and decide what belongs in the first version. Then I build the UI with **TypeScript and Next.js**, write the backend in **Java and Spring Boot**, and test where the flow might break.
 
-My QA background shapes how I prioritize. At **Toss**, I tested shopping flows across iOS, Android, and the web. At **Thoth AI**, I coach Korean-language reviewers and train new QA teammates.
+**I learn fast by making small, testable changes.** In an unfamiliar codebase, I follow one user action from the screen to the database. That helps me spot the riskiest assumptions early and focus my time where it matters most.
+
+At **Toss**, I tested shopping flows across iOS, Android, and the web. At **Thoth AI**, I coach Korean-language reviewers and train new QA teammates.
 
 ## 🧸 `my_toolbox.json`
 
