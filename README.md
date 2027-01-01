@@ -16,11 +16,11 @@
 
 ## 🐰 `about_me.card`
 
-Hi, I’m **Minjoo Suh**, a software developer based in **Seoul, Korea**. I build web apps with **TypeScript and Next.js** and backend services with **Java and Spring Boot**. My work in QA shapes the way I design and test them.
+Hi, I’m **Minjoo Suh**, a software developer based in **Seoul, Korea**. I build web apps with **TypeScript and Next.js** and backend services with **Java and Spring Boot**.
 
-I like figuring out which parts of a feature need a model and which ones I can check in code. For example, I use AI to draft reviews from photos and firsthand notes, then run a separate validator to count images, check required keywords, and flag missing links.
+**I learn quickly by getting hands-on.** When I join a new team, I pick one feature, trace it from the UI to the database, and make a small change I can test. That gives me a working picture of the codebase and helps me ask better questions.
 
-At **Toss**, I tested shopping flows across iOS, Android, and the web. At **Thoth AI**, I coach three Korean-language reviewers and train new QA teammates. When two reviewers disagree, I compare the cases side by side and document the detail that changes the decision.
+My QA background shapes how I prioritize. At **Toss**, I tested shopping flows across iOS, Android, and the web. At **Thoth AI**, I coach Korean-language reviewers and train new QA teammates.
 
 ## 🧸 `my_toolbox.json`
 
@@ -35,11 +35,9 @@ At **Toss**, I tested shopping flows across iOS, Android, and the web. At **Thot
 
 ## 💌 `how_i_work.md`
 
-**What happens if a payment callback arrives while the user’s request is still running?**
-
-That’s a race condition I tested in a Spring Boot checkout flow. I used `ExecutorService` to run requests on separate threads and `CountDownLatch` to release them together. With MySQL running in Testcontainers, I could inspect the final database state after both requests finished.
-
-I also think about retries. In a Kafka consumer, I store an idempotency key for each processed event so the same event can’t trigger the update twice.
+- **Start with the biggest risk.** In a checkout flow, I want to know what happens when a payment callback and a user request arrive at the same time. I use concurrent tests to reproduce that race and check the final database state.
+- **Automate the repetitive parts.** I’d rather write a small validator once than manually count images and check links in every AI-generated draft.
+- **Make answers easy to reuse.** When reviewers disagree, I compare examples side by side, confirm the reasoning with the policy team, and write a short guide in Korean so the next person can make the call independently.
 
 ```bash
 $ cat weekend.txt
