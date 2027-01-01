@@ -1,102 +1,50 @@
-<br>
+<img src="./assets/minjoo.svg" width="100%" alt="Minjoo Suh — Software Engineering &amp; AI Quality · Seoul, Korea">
 
-<h2 align="center">🙋‍♀️ Welcome</h2>
+I build web apps and test how they behave when things get messy. One question I like to ask during a design review is **what happens if someone taps Pay twice on a slow connection?**
 
-<br>
+At **Toss**, I tested commerce flows across iOS, Android, and the web. At **Thoth AI**, I work on Korean-language AI quality, coach reviewers, and turn tricky cases into examples the team can use.
 
+## Selected projects
+
+### 🟣 [ReviewForge](https://github.com/MINJOOOONG/reviewforge-agentforge-seoul) &nbsp; · &nbsp; AI writing assistant
+
+As a blogger, I kept switching between my photos, visit notes, and campaign briefs. I built ReviewForge to draft reviews from my own material and flag missing requirements before I publish.
+
+`Next.js` `TypeScript` &nbsp; [Try the live demo ↗](https://reviewforge-agentforge-seoul.vercel.app)
+
+### 🔵 [Commerce Platform](https://github.com/MINJOOOONG/E-commerce-Backend-) &nbsp; · &nbsp; Backend engineering
+
+How do you keep product rankings current as shoppers browse and buy? This project uses Kafka to process shopping events, Redis to serve live rankings, and Spring Batch to build weekly and monthly rankings.
+
+`Java 21` `Spring Boot` `MySQL` `Redis` `Kafka`
+
+### 🟠 [AntBattle](https://github.com/MINJOOOONG/AntBattle) &nbsp; · &nbsp; Social game
+
+Two friends each pick a Korean stock and agree on a finish date. The ant with the better return grows bigger as prices change. Winners earn accessories for their ants. No real money changes hands.
+
+`TypeScript` `Express` `PostgreSQL` `Prisma`
+
+## How I test
+
+| When I see… | I ask… |
+| :--- | :--- |
+| A checkout timeout | Did the payment succeed before the app lost the response? What happens on retry? |
+| A generated review | Can I trace each claim to a photo or a note from the visit? |
+| Two reviewers who disagree | Which detail changed the decision? Can we turn it into a test case? |
+
+<details>
+<summary><strong>Tools &amp; background</strong></summary>
+
+- **Web** · React, Next.js, TypeScript, Node.js
+- **Testing** · TestRail, Jira, JUnit 5, Testcontainers
+- **Analysis** · SQL, Excel, A/B testing
+- **Education** · B.S. in Information and Communications Engineering, Hankuk University of Foreign Studies
+
+</details>
+
+<details>
+<summary><strong>After hours · My GitAnimals farm</strong></summary>
 <p align="center">
-  👋 안녕하세요, 도전과 재미를 사랑하는 개발자 <strong>서민주</strong>입니다. <br>
-  <strong>AI 시대에 QA 시각을 곁들인</strong> 꼼꼼하고 독창적인 개발자를 지향합니다.<br>
-  사용자 경험과 서비스 흐름을 이해하는 개발에 관심이 많으며,<br>
-  <strong>기획 → 구현 → 배포</strong>까지 완주하는 것을 중요하게 생각합니다.<br>
-  <br>
-  🚀 새로운 아이디어를 실험하고 실제 서비스로 만들어보는 것을 좋아합니다.<br>
-  “왜 이렇게 동작할까?”를 자주 고민하며 더 나은 구조를 설계하려 노력합니다.<br>
- 함께 즐겁게 성장하는 개발자가 되고 싶습니다.<br>
+  <a href="https://www.gitanimals.org/en_US?utm_medium=image&amp;utm_source=MINJOOOONG&amp;utm_content=farm"><img src="https://render.gitanimals.org/farms/MINJOOOONG" width="620" alt="Minjoo's GitAnimals farm"></a>
 </p>
-
-<div align="center">
-  <em>Curious, Careful, Creative. 호기심으로 시작해 끝까지 완주하는 개발자.</em>
-</div>
-
-<br>
-<br>
-
-<!-- ===================== -->
-<!-- 🐾 GITANIMALS (MINJOO) -->
-<!-- ===================== -->
-
-<div align="center">
-  <a href="https://www.gitanimals.org/en_US?utm_medium=image&utm_source=MINJOOOONG&utm_content=farm">
-<img
-  src="https://render.gitanimals.org/farms/MINJOOOONG"
-      width="620"
-      height="420"
-      alt="Personal Gitanimals"
-    />
-  </a>
-</div>
-
-
-<br>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=MINJOOOONG&show_icons=true&theme=rose_pine" alt="Minjoo's GitHub stats" />
-</p>
-
-<br>
-
-<hr>
-
-<h3 align="center">🔨 Used Skills & Tools</h3>
-
-<div align="center">
-  <table align="center">
-    <tr>
-      <td align="center" width="15%"><b>Frontend</b></td>
-      <td>
-        <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
-        <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
-        <img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-      </td>
-    </tr>
-    <tr>
-      <td align="center"><b>QA & Testing</b></td>
-      <td>
-        <img src="https://img.shields.io/badge/Test%20Design-6A5ACD?style=for-the-badge"/>
-        <img src="https://img.shields.io/badge/Scenario%20Based%20Testing-9370DB?style=for-the-badge"/>
-        <img src="https://img.shields.io/badge/UX%20Review-F58FA0?style=for-the-badge"/>
-      </td>
-    </tr>
-    <tr>
-      <td align="center"><b>Backend & Infra</b></td>
-      <td>
-        <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
-      </td>
-    </tr>
-    <tr>
-      <td align="center"><b>Tools</b></td>
-      <td>
-        <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-        <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white"/>
-      </td>
-    </tr>
-  </table>
-</div>
-
-<br>
-<br>
-
-<hr>
-
-<h3 align="center">🚀 Projects</h3>
-
-
-
-<br>
-<br>
-
+</details>
